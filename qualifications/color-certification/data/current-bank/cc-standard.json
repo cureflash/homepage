@@ -1,0 +1,2421 @@
+{
+ "format": "power-color-cc-standard-runtime-v1",
+ "grade": "cc-standard",
+ "examStage": "cc",
+ "productionApproved": false,
+ "notice": "Claudeが作成した学習用の問題。公開前に内容の確認が必要。",
+ "skills": [
+  {
+   "id": "ccs.basics.new",
+   "label": "色の基本",
+   "categoryId": "ccs.basics"
+  },
+  {
+   "id": "ccs.notation.new",
+   "label": "色の表し方",
+   "categoryId": "ccs.notation"
+  },
+  {
+   "id": "ccs.psychology.new",
+   "label": "色の心理と視覚効果",
+   "categoryId": "ccs.psychology"
+  },
+  {
+   "id": "ccs.harmony.new",
+   "label": "配色と色彩調和",
+   "categoryId": "ccs.harmony"
+  },
+  {
+   "id": "ccs.lifestyle.new",
+   "label": "生活と色",
+   "categoryId": "ccs.lifestyle"
+  },
+  {
+   "id": "ccs.business.new",
+   "label": "商品・ビジネスと色",
+   "categoryId": "ccs.business"
+  },
+  {
+   "id": "ccs.environment.new",
+   "label": "環境・ユニバーサルデザイン",
+   "categoryId": "ccs.environment"
+  }
+ ],
+ "questions": [
+  {
+   "id": "new-ccs-basics-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "物の色が見えるまでの流れを、順番どおりに並べてください。",
+   "sentence": "物の色が見えるまでの流れを、順番どおりに並べてください。",
+   "explanation": "光源から出た光が物体に当たり、反射した光が眼に入って網膜で受け取られます。その信号が視神経を通って脳に伝わり、色として感じられます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "光源から光が出る",
+    "物体で光が反射する",
+    "眼の網膜で光を受け取る",
+    "脳で色として感じる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "光源から光が出る → 物体で光が反射する → 眼の網膜で光を受け取る → 脳で色として感じる",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-basics-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "物の色が見えるために必要な3つの要素の組合せとして、適切なものはどれですか。",
+   "sentence": "物の色が見えるために必要な3つの要素の組合せとして、適切なものはどれですか。",
+   "explanation": "物の色が見えるには、照らす光、光を反射したり透過したりする物体、その光を受け取って色として感じる眼と脳のはたらき（視覚）の3つが必要です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤・緑・青",
+    "光・物体・視覚（眼と脳）",
+    "色相・明度・彩度",
+    "光源・影・背景"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "光・物体・視覚（眼と脳）"
+  },
+  {
+   "id": "new-ccs-basics-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "非常ボタンを赤くする色の使い方が、主にねらっている色のはたらきはどれですか。",
+   "sentence": "非常ボタンを赤くする色の使い方が、主にねらっている色のはたらきはどれですか。",
+   "explanation": "鮮やかな赤は人の注意を引きつける誘目性が高いため、非常ボタンや消火器など、すぐに見つけてほしい物に使われます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "装飾",
+    "保温",
+    "誘目（注意を引く）",
+    "素材の保護"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "誘目（注意を引く）"
+  },
+  {
+   "id": "new-ccs-basics-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "ゴミの分別容器を種類ごとに色分けする使い方が、主にねらっている色のはたらきはどれですか。",
+   "sentence": "ゴミの分別容器を種類ごとに色分けする使い方が、主にねらっている色のはたらきはどれですか。",
+   "explanation": "色分けによって種類の違いを一目で見分けられるようにするのは、色の識別のはたらきです。色だけでなく文字や図記号を添えると、より確実に伝わります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "装飾",
+    "保温",
+    "味覚の強調",
+    "識別（見分ける）"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "識別（見分ける）"
+  },
+  {
+   "id": "new-ccs-basics-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "色ガラスやジュースのように、光が通り抜けることで見える色を何といいますか。",
+   "sentence": "色ガラスやジュースのように、光が通り抜けることで見える色を何といいますか。",
+   "explanation": "物体を透過した光によって見える色を透過色といいます。物体の表面で反射した光による色は表面色、光源そのものの色は光源色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "透過色",
+    "表面色",
+    "光源色",
+    "開口色"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "透過色"
+  },
+  {
+   "id": "new-ccs-basics-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "光源色の例として、適切なものはどれですか。",
+   "sentence": "光源色の例として、適切なものはどれですか。",
+   "explanation": "光源色は、光を出しているものそのものの色です。信号機のランプのように自ら光る物の色が当たります。ポストや葉の色は表面色、ガラス瓶の色は透過色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤く塗られたポストの色",
+    "信号機のランプの光の色",
+    "緑の葉の色",
+    "青いガラス瓶の色"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "信号機のランプの光の色"
+  },
+  {
+   "id": "new-ccs-basics-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "人が光として感じる範囲のうち、最も波長が短い側に感じる色はどれですか。",
+   "sentence": "人が光として感じる範囲のうち、最も波長が短い側に感じる色はどれですか。",
+   "explanation": "可視光の中では、波長の長い側から赤、黄、緑、青、紫の順に感じられ、紫が最も短い波長の側にあります。紫より短い波長の電磁波は紫外線です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤",
+    "黄",
+    "緑",
+    "紫"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "紫"
+  },
+  {
+   "id": "new-ccs-basics-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "黒く見える物体の、光の反射の特徴として適切なものはどれですか。",
+   "sentence": "黒く見える物体の、光の反射の特徴として適切なものはどれですか。",
+   "explanation": "黒い物体は、可視光の各波長をほぼ均等に、しかも大部分を吸収するため、反射する光が少なく黒く見えます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "可視光の大部分を吸収する",
+    "長い波長の光を特に強く反射する",
+    "可視光のすべてを強く反射する",
+    "短い波長の光を特に強く反射する"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "可視光の大部分を吸収する"
+  },
+  {
+   "id": "new-ccs-basics-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "色を表す「色の三属性」の組合せとして、適切なものはどれですか。",
+   "sentence": "色を表す「色の三属性」の組合せとして、適切なものはどれですか。",
+   "explanation": "色の三属性は、色みの種類を表す色相、明るさを表す明度、鮮やかさを表す彩度の3つです。有彩色は三属性をすべてもち、無彩色は明度だけをもちます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤・緑・青",
+    "光源・物体・眼",
+    "色相・明度・彩度",
+    "白・黒・灰"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "色相・明度・彩度"
+  },
+  {
+   "id": "new-ccs-basics-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "無彩色の特徴として、適切なものはどれですか。",
+   "sentence": "無彩色の特徴として、適切なものはどれですか。",
+   "explanation": "白・灰色・黒の無彩色は色みをもたないため、色相と彩度がなく、明度だけをもちます。色みのある有彩色は、色相・明度・彩度の三属性をすべてもちます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相と彩度だけをもつ",
+    "三属性のすべてをもつ",
+    "明度だけをもち、色相と彩度をもたない",
+    "彩度だけをもつ"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "明度だけをもち、色相と彩度をもたない"
+  },
+  {
+   "id": "new-ccs-basics-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "雨上がりに見える虹（主虹）の色を、外側から順に並べてください。",
+   "sentence": "雨上がりに見える虹（主虹）の色を、外側から順に並べてください。",
+   "explanation": "主虹は、雨粒の中で光が屈折・反射して波長ごとに分かれることで見えます。波長の長い赤が外側、短い紫が内側になり、その間に黄や緑が並びます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "赤",
+    "黄",
+    "緑",
+    "紫"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "赤 → 黄 → 緑 → 紫",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "外側",
+     "内側"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-basics-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.basics.new",
+   "categoryId": "ccs.basics",
+   "prompt": "色の恒常性の例として、適切なものはどれですか。",
+   "sentence": "色の恒常性の例として、適切なものはどれですか。",
+   "explanation": "照明の光が変わって眼に届く光が変化しても、物の色をおおむね同じ色として感じるはたらきを色の恒常性といいます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "夕方の光の下でも、白いシャツを白いと感じる",
+    "明るい色が、実際より大きく見える",
+    "赤を見たあとに、青緑の像が見える",
+    "暖色が、実際より近くに見える"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "夕方の光の下でも、白いシャツを白いと感じる"
+  },
+  {
+   "id": "new-ccs-note-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "色見本を、明度の高い順に並べてください。",
+   "sentence": "色見本を、明度の高い順に並べてください。",
+   "explanation": "色相が違っても、明るさだけを比べることができます。白に近いアイボリーが最も明るく、空色、若竹色と続き、深い青の群青色が最も暗くなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "アイボリー",
+    "空色",
+    "若竹色",
+    "群青色"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "アイボリー → 空色 → 若竹色 → 群青色",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "明るい",
+     "暗い"
+    ],
+    "choiceColorRefs": [
+     "c3-conventional-062",
+     "c3-conventional-017",
+     "c3-conventional-013",
+     "c3-conventional-022"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-note-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "色見本を、彩度の高い順に並べてください。",
+   "sentence": "色見本を、彩度の高い順に並べてください。",
+   "explanation": "鮮やかな黄のジョンブリアンが最も彩度が高く、ゴールデンイエロー、黄みの茶のタンと続き、灰みの強い茶鼠が最も彩度の低い色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "ジョンブリアン",
+    "ゴールデンイエロー",
+    "タン",
+    "茶鼠"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "ジョンブリアン → ゴールデンイエロー → タン → 茶鼠",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "鮮やか",
+     "くすんだ"
+    ],
+    "choiceColorRefs": [
+     "c2-conventional-047",
+     "c2-conventional-042",
+     "c2-conventional-040",
+     "c2-conventional-029"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-note-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "マンセル表色系で、無彩色を表す書き方として適切なものはどれですか。",
+   "sentence": "マンセル表色系で、無彩色を表す書き方として適切なものはどれですか。",
+   "explanation": "マンセル表色系の無彩色は、Neutralの頭文字Nに明度の数値を付けてN5のように表します。有彩色は、色相・明度・彩度を「5R 4/14」のように表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "5Rのように、色相の記号だけで表す",
+    "/5のように、彩度の数値だけで表す",
+    "N5のように、Nと明度の数値で表す",
+    "W5のように、白の量で表す"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "N5のように、Nと明度の数値で表す"
+  },
+  {
+   "id": "new-ccs-note-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "マンセル表色系で、明度の数値が大きいほど、色はどう見えますか。",
+   "sentence": "マンセル表色系で、明度の数値が大きいほど、色はどう見えますか。",
+   "explanation": "マンセル表色系の明度は、理想的な黒を0、理想的な白を10とした数値で、大きいほど明るい色になります。鮮やかさは彩度の数値で表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "暗く見える",
+    "明るく見える",
+    "鮮やかに見える",
+    "くすんで見える"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "明るく見える"
+  },
+  {
+   "id": "new-ccs-note-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "色の三属性のうち、色みの強さ（鮮やかさ）を表すものはどれですか。",
+   "sentence": "色の三属性のうち、色みの強さ（鮮やかさ）を表すものはどれですか。",
+   "explanation": "彩度は色みの強さ、つまり鮮やかさの度合いを表します。色相は赤や青などの色みの種類、明度は明るさを表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相",
+    "明度",
+    "彩度",
+    "色調"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "彩度"
+  },
+  {
+   "id": "new-ccs-note-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "純色の説明として、適切なものはどれですか。",
+   "sentence": "純色の説明として、適切なものはどれですか。",
+   "explanation": "純色は、それぞれの色相の中で最も彩度が高い色です。純色に白を混ぜた色は明清色、黒を混ぜた色は暗清色、灰色を混ぜた色は中間色（濁色）といいます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "各色相の中で、最も彩度の高い色",
+    "有彩色に、白を混ぜた色",
+    "有彩色に、黒を混ぜた色",
+    "有彩色に、灰色を混ぜた色"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "各色相の中で、最も彩度の高い色"
+  },
+  {
+   "id": "new-ccs-note-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "JISの系統色名の作り方として、適切なものはどれですか。",
+   "sentence": "JISの系統色名の作り方として、適切なものはどれですか。",
+   "explanation": "系統色名は、赤や青などの基本色名に、「明るい」「くすんだ」などの明度・彩度の修飾語や、「赤みの」などの色相の修飾語を付けて、色を系統的に表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "昔から使われてきた呼び名で表す",
+    "色相と明度を、記号と数値で表す",
+    "基本色名に、明度・彩度や色相の修飾語を付ける",
+    "外来語の色名に置き換えて表す"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "基本色名に、明度・彩度や色相の修飾語を付ける"
+  },
+  {
+   "id": "new-ccs-note-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "慣用色名の説明として、適切なものはどれですか。",
+   "sentence": "慣用色名の説明として、適切なものはどれですか。",
+   "explanation": "慣用色名は、桜色や空色、エメラルドグリーンのように、動植物や鉱物など身近な物の名前に由来するものが多く、色のイメージが伝わりやすい色名です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相・明度・彩度を数値で表した記号",
+    "基本色名に修飾語を付けて作る名前",
+    "身近な物の名前に由来するものが多い色名",
+    "色相環の番号で色を表した呼び名"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "身近な物の名前に由来するものが多い色名"
+  },
+  {
+   "id": "new-ccs-note-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "CIEのXYZ表色系の特徴として、適切なものはどれですか。",
+   "sentence": "CIEのXYZ表色系の特徴として、適切なものはどれですか。",
+   "explanation": "XYZ表色系は、ある色と等しく見える光の混合量（三刺激値）をもとに色を数値で表す混色系の表色系で、測色の基本となっています。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色票を並べて、見た目で色を表す",
+    "光の混色をもとに、色を数値で表す",
+    "慣用色名で、色を言葉で表す",
+    "印刷インキの量で、色を表す"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "光の混色をもとに、色を数値で表す"
+  },
+  {
+   "id": "new-ccs-note-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "L*a*b*表色系の「L*」が表すものはどれですか。",
+   "sentence": "L*a*b*表色系の「L*」が表すものはどれですか。",
+   "explanation": "L*a*b*表色系では、L*が明度、a*が赤から緑の方向、b*が黄から青の方向の度合いを表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤〜緑の度合い",
+    "黄〜青の度合い",
+    "明度",
+    "色温度"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "明度"
+  },
+  {
+   "id": "new-ccs-note-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "PCCSの「トーン」の考え方として、適切なものはどれですか。",
+   "sentence": "PCCSの「トーン」の考え方として、適切なものはどれですか。",
+   "explanation": "トーンは、明度と彩度を合わせて「明るい」「くすんだ」などの色の調子として表す考え方です。色相が違っても、同じトーンの色には共通した印象があります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "明度と彩度を合わせた色の調子",
+    "色相だけで分けた分類",
+    "明度だけで分けた段階",
+    "光源の種類による分類"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "明度と彩度を合わせた色の調子"
+  },
+  {
+   "id": "new-ccs-note-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.notation.new",
+   "categoryId": "ccs.notation",
+   "prompt": "色を記号や数値で表すことの利点として、適切なものはどれですか。",
+   "sentence": "色を記号や数値で表すことの利点として、適切なものはどれですか。",
+   "explanation": "色名や言葉だけでは、思い浮かべる色が人によって違います。表色系の記号や数値を使うと、色を正確に伝え、記録しやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "誰にでも同じ色を正確に伝えやすい",
+    "色の好みが人によらず同じになる",
+    "色がより鮮やかに見えるようになる",
+    "照明がなくても色が見えるようになる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "誰にでも同じ色を正確に伝えやすい"
+  },
+  {
+   "id": "new-ccs-psy-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "色見本を、大きく膨らんで見えやすい順に並べてください。",
+   "sentence": "色見本を、大きく膨らんで見えやすい順に並べてください。",
+   "explanation": "同じ色相では、明度が高い色ほど膨張して大きく見えやすく、明度が低い色ほど収縮して小さく見えやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "p22+",
+    "lt22+",
+    "d22",
+    "dkg22"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "p22+ → lt22+ → d22 → dkg22",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "大きく見える",
+     "小さく見える"
+    ],
+    "choiceColorRefs": [
+     "pccs-ref-p22-plus",
+     "pccs-ref-lt22-plus",
+     "pccs-ref-d22",
+     "pccs-ref-dkg22"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-psy-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "色から感じる暖かさ・冷たさに、最も関係が深い属性はどれですか。",
+   "sentence": "色から感じる暖かさ・冷たさに、最も関係が深い属性はどれですか。",
+   "explanation": "暖かさ・冷たさの感じ方は、主に色相に関係します。赤や黄赤などの暖色は暖かく、青緑や青などの寒色は冷たく感じられやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相",
+    "明度",
+    "彩度",
+    "光沢"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "色相"
+  },
+  {
+   "id": "new-ccs-psy-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "色から感じる重さ・軽さに、最も関係が深い属性はどれですか。",
+   "sentence": "色から感じる重さ・軽さに、最も関係が深い属性はどれですか。",
+   "explanation": "重さ・軽さの感じ方は、主に明度に関係します。明度の高い色は軽く、明度の低い色は重く感じられやすいため、荷物の箱などには明るい色が使われることがあります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相",
+    "彩度",
+    "面積",
+    "明度"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "明度"
+  },
+  {
+   "id": "new-ccs-psy-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "長い時間を過ごす作業空間の壁の色として、興奮や目の疲れを抑えやすい色はどれですか。",
+   "sentence": "長い時間を過ごす作業空間の壁の色として、興奮や目の疲れを抑えやすい色はどれですか。",
+   "explanation": "彩度の高い色は興奮感を与えやすく、長時間見ると疲れにつながることがあります。長く過ごす空間の広い面には、彩度を抑えた穏やかな色が向きます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "鮮やかな赤",
+    "彩度を抑えた穏やかな色",
+    "鮮やかな黄",
+    "強い光沢のある黒"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "彩度を抑えた穏やかな色"
+  },
+  {
+   "id": "new-ccs-psy-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "同時対比の説明として、適切なものはどれですか。",
+   "sentence": "同時対比の説明として、適切なものはどれですか。",
+   "explanation": "隣り合う色や、図と背景の色が互いに影響し合い、色の違いが強調されて見える現象を同時対比といいます。前に見た色の影響を受けるのは継時対比です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "前に見た色の影響で、次の色が違って見える",
+    "隣り合う色が影響し合い、違いが強調されて見える",
+    "離れて見ると、隣の色と混ざって見える",
+    "明るい場所で、色が急に消えて見える"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "隣り合う色が影響し合い、違いが強調されて見える"
+  },
+  {
+   "id": "new-ccs-psy-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "文字や記号の読みやすさの度合いを何といいますか。",
+   "sentence": "文字や記号の読みやすさの度合いを何といいますか。",
+   "explanation": "文字や記号の読みやすさを可読性といい、文字と背景の明度差が大きく影響します。注意の引きやすさは誘目性、複数の色の見分けやすさは識別性です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "誘目性",
+    "識別性",
+    "可読性",
+    "進出性"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "可読性"
+  },
+  {
+   "id": "new-ccs-psy-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "路線図の色分けのように、複数の色を見分けやすいかどうかを表す性質はどれですか。",
+   "sentence": "路線図の色分けのように、複数の色を見分けやすいかどうかを表す性質はどれですか。",
+   "explanation": "複数の色を互いに見分けられるかどうかを識別性といいます。色相だけでなく明度や彩度にも差をつけると、識別性が高まります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "識別性",
+    "可読性",
+    "誘目性",
+    "視認性"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "識別性"
+  },
+  {
+   "id": "new-ccs-psy-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "面積効果の例として、適切なものはどれですか。",
+   "sentence": "面積効果の例として、適切なものはどれですか。",
+   "explanation": "同じ色でも面積が大きくなるほど明るく鮮やかに見える現象を面積効果といいます。補色を並べたときの見え方は補色対比、暗い場所での見え方の変化はプルキンエ現象です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "補色を並べると、互いに鮮やかに見える",
+    "壁一面に塗ると、見本より明るく見える",
+    "暗い場所では、青が明るく見える",
+    "赤を見たあと、青緑の像が見える"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "壁一面に塗ると、見本より明るく見える"
+  },
+  {
+   "id": "new-ccs-psy-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "暖色系の内装や照明を使った飲食店で、客が感じやすい印象として適切なものはどれですか。",
+   "sentence": "暖色系の内装や照明を使った飲食店で、客が感じやすい印象として適切なものはどれですか。",
+   "explanation": "暖色系の色や照明は温かさや親しみを感じさせやすく、くつろげる雰囲気をつくるのに向いています。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "冷たく、緊張した印象",
+    "広く、寒々しい印象",
+    "暗く、重苦しい印象",
+    "温かく、くつろげる印象"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "温かく、くつろげる印象"
+  },
+  {
+   "id": "new-ccs-psy-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "甘い味を連想させやすい色として、一般によく挙げられるものはどれですか。",
+   "sentence": "甘い味を連想させやすい色として、一般によく挙げられるものはどれですか。",
+   "explanation": "ピンクや明るい暖色は甘い味を連想させやすく、菓子のパッケージなどによく使われます。色から味を連想する感じ方は、経験や文化の影響も受けます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "medium"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "灰色",
+    "青緑",
+    "ピンク",
+    "黒"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "ピンク"
+  },
+  {
+   "id": "new-ccs-psy-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "色の象徴の例として、適切なものはどれですか。",
+   "sentence": "色の象徴の例として、適切なものはどれですか。",
+   "explanation": "社会や文化の中で色に一定の意味が与えられ、共有されているものを色の象徴といいます。白が清潔さや純粋さを表すのはその一例です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤を見ると、体の温度が上がったように感じる",
+    "青い壁の部屋は、実際より広く見える",
+    "日本で白が、清潔さや純粋さを表すことが多い",
+    "黄は、ほかの純色より明度が高く見える"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "日本で白が、清潔さや純粋さを表すことが多い"
+  },
+  {
+   "id": "new-ccs-psy-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.psychology.new",
+   "categoryId": "ccs.psychology",
+   "prompt": "道路工事の看板に、黄赤（オレンジ）がよく使われる理由として適切なものはどれですか。",
+   "sentence": "道路工事の看板に、黄赤（オレンジ）がよく使われる理由として適切なものはどれですか。",
+   "explanation": "黄赤のような鮮やかな暖色は誘目性が高く、遠くからでも注意を引きつけやすいため、工事看板や安全用品によく使われます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "誘目性が高く、注意を引きつけやすいため",
+    "後退色で、遠くにあるように見えるため",
+    "沈静感があり、落ち着いて見えるため",
+    "明度が低く、景色に溶け込むため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "誘目性が高く、注意を引きつけやすいため"
+  },
+  {
+   "id": "new-ccs-harm-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "PCCSのトーンを、明度の高いものから順に並べてください。",
+   "sentence": "PCCSのトーンを、明度の高いものから順に並べてください。",
+   "explanation": "ペールは白みを多く含む最も明るいトーンで、ライト、灰みを含む中くらいの明るさのダル、黒みを含むダークの順に暗くなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "ペール",
+    "ライト",
+    "ダル",
+    "ダーク"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "ペール → ライト → ダル → ダーク",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "明るい",
+     "暗い"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-harm-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "PCCSの色相環で、黄から青へ向かって色相名を順に並べてください。",
+   "sentence": "PCCSの色相環で、黄から青へ向かって色相名を順に並べてください。",
+   "explanation": "PCCSの色相環では、黄（8）から黄緑（10）、緑（12）、青緑、青（18）へと色相が並んでいます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "黄",
+    "黄緑",
+    "緑",
+    "青"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "黄 → 黄緑 → 緑 → 青",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "黄の側",
+     "青の側"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-harm-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "配色を考えるとき、最初に明確にしておきたいことはどれですか。",
+   "sentence": "配色を考えるとき、最初に明確にしておきたいことはどれですか。",
+   "explanation": "配色は、何のために、どんな印象を伝えたいかによって選ぶ色が変わります。まず目的とイメージを明確にしてから、色相やトーンを選んでいきます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "配色の目的と伝えたいイメージ",
+    "使う色の名前",
+    "使う色の数",
+    "アクセントカラーの位置"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "配色の目的と伝えたいイメージ"
+  },
+  {
+   "id": "new-ccs-harm-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "同じ色の組合せを繰り返して、リズムや統一感を出す配色技法はどれですか。",
+   "sentence": "同じ色の組合せを繰り返して、リズムや統一感を出す配色技法はどれですか。",
+   "explanation": "2色以上の組合せを一つの単位として繰り返す配色技法をレピテーションといいます。チェックやストライプなどの柄に多く見られます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "セパレーション",
+    "グラデーション",
+    "レピテーション",
+    "アクセント"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "レピテーション"
+  },
+  {
+   "id": "new-ccs-harm-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "色相差が大きく、彩度も高い色どうしの配色の印象として適切なものはどれですか。",
+   "sentence": "色相差が大きく、彩度も高い色どうしの配色の印象として適切なものはどれですか。",
+   "explanation": "色相差が大きく彩度の高い色を組み合わせると、色の対比が強くなり、華やかで躍動的な印象になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "穏やかで落ち着いた印象",
+    "単調で静かな印象",
+    "淡くやさしい印象",
+    "華やかで躍動的な印象"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "華やかで躍動的な印象"
+  },
+  {
+   "id": "new-ccs-harm-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "まとまりのある配色にするための方法として、適切なものはどれですか。",
+   "sentence": "まとまりのある配色にするための方法として、適切なものはどれですか。",
+   "explanation": "色相をそろえる、またはトーンをそろえるなど、配色の中に共通する要素をもたせると、まとまりのある配色になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相かトーンのどちらかに共通性をもたせる",
+    "使う色ごとに色相もトーンも変える",
+    "色の数をなるべく多くする",
+    "補色どうしを中心に組み合わせる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "色相かトーンのどちらかに共通性をもたせる"
+  },
+  {
+   "id": "new-ccs-harm-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "セパレーションの効果として、適切なものはどれですか。",
+   "sentence": "セパレーションの効果として、適切なものはどれですか。",
+   "explanation": "セパレーションは、色と色の間に別の色をはさむ技法です。似た色どうしのぼやけた配色を引き締めたり、強すぎる対比をやわらげたりできます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "2色を混ぜ合わせたように見せる",
+    "全体の明るさを均一にそろえる",
+    "境目をはっきりさせて、配色を引き締める",
+    "使っている色の数を少なく見せる"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "境目をはっきりさせて、配色を引き締める"
+  },
+  {
+   "id": "new-ccs-harm-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "配色で明度差を小さくしたときの印象として、適切なものはどれですか。",
+   "sentence": "配色で明度差を小さくしたときの印象として、適切なものはどれですか。",
+   "explanation": "明度差が小さい配色は、色の境目がやわらかく見え、穏やかでまとまった印象になります。明度差を大きくすると、はっきりした力強い印象になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "穏やかでまとまった印象",
+    "はっきりして目立つ印象",
+    "力強く硬い印象",
+    "にぎやかで刺激的な印象"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "穏やかでまとまった印象"
+  },
+  {
+   "id": "new-ccs-harm-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "トリコロール配色の代表的な例として、適切なものはどれですか。",
+   "sentence": "トリコロール配色の代表的な例として、適切なものはどれですか。",
+   "explanation": "トリコロールは「3色」の意味で、フランスの国旗のような赤・白・青の組合せが代表的です。はっきり対比した3色を組み合わせる配色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "水色・青・紺",
+    "赤・白・青",
+    "赤・赤紫・紫",
+    "白・灰・黒"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "赤・白・青"
+  },
+  {
+   "id": "new-ccs-harm-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "色相の違う色を同じトーンでそろえた配色の特徴として、適切なものはどれですか。",
+   "sentence": "色相の違う色を同じトーンでそろえた配色の特徴として、適切なものはどれですか。",
+   "explanation": "同じトーンでそろえると、色相が違っても明るさや鮮やかさの調子が共通するため、全体に統一感のある印象になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相差が感じられず、単色に見える",
+    "明暗の差が大きく、力強く見える",
+    "色相が違っても、共通の印象でまとまる",
+    "すべての色が無彩色に見える"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "色相が違っても、共通の印象でまとまる"
+  },
+  {
+   "id": "new-ccs-harm-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "有彩色の配色に、白・灰・黒などの無彩色を加える利点として適切なものはどれですか。",
+   "sentence": "有彩色の配色に、白・灰・黒などの無彩色を加える利点として適切なものはどれですか。",
+   "explanation": "無彩色は色相をもたないため、どんな有彩色とも合わせやすく、強い色どうしの間をつないだり、全体をまとめたりする役割を果たします。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "どの色とも合わせやすく、配色をまとめやすい",
+    "すべての色が暖色に見えるようになる",
+    "有彩色の色相が補色に変わる",
+    "有彩色の彩度がそろって同じになる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "どの色とも合わせやすく、配色をまとめやすい"
+  },
+  {
+   "id": "new-ccs-harm-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.harmony.new",
+   "categoryId": "ccs.harmony",
+   "prompt": "アクセントカラーを効果的に使う方法として、適切なものはどれですか。",
+   "sentence": "アクセントカラーを効果的に使う方法として、適切なものはどれですか。",
+   "explanation": "アクセントカラーは、全体の色と対照的な色を小さな面積に使うことで、配色を引き締め、視線を集めるポイントをつくります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "全体と同じ色を、広い面積に使う",
+    "全体と対照的な色を、小さな面積に使う",
+    "全体と同じトーンの色を、半分の面積に使う",
+    "色を使わず、余白を増やす"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "全体と対照的な色を、小さな面積に使う"
+  },
+  {
+   "id": "new-ccs-life-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "家電製品の色見本を、明度の高い順に並べてください。",
+   "sentence": "家電製品の色見本を、明度の高い順に並べてください。",
+   "explanation": "家電製品によく使われる無彩色に近い色も、明るさは大きく違います。アイボリーが最も明るく、シルバーグレイ、スレートグレイと続き、ランプブラックが最も暗くなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "アイボリー",
+    "シルバーグレイ",
+    "スレートグレイ",
+    "ランプブラック"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "アイボリー → シルバーグレイ → スレートグレイ → ランプブラック",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "明るい",
+     "暗い"
+    ],
+    "choiceColorRefs": [
+     "c3-conventional-062",
+     "c3-conventional-064",
+     "c2-conventional-062",
+     "c2-conventional-063"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-life-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "インテリアで、天井を床より暗い色にしたときの印象として適切なものはどれですか。",
+   "sentence": "インテリアで、天井を床より暗い色にしたときの印象として適切なものはどれですか。",
+   "explanation": "暗い色は重く感じられるため、天井を暗くすると上から押さえつけられるような圧迫感が生まれやすくなります。一般には上を明るく、下を暗くすると安定感が出ます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "圧迫感があり、重心が上がった印象",
+    "広々として安定した印象",
+    "軽やかで明るい印象",
+    "印象はまったく変わらない"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "圧迫感があり、重心が上がった印象"
+  },
+  {
+   "id": "new-ccs-life-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "製品の色を、素材や表面の仕上げと合わせて検討するデザインの考え方を何といいますか。",
+   "sentence": "製品の色を、素材や表面の仕上げと合わせて検討するデザインの考え方を何といいますか。",
+   "explanation": "CMFはColor（色）、Material（素材）、Finish（仕上げ）の頭文字で、これらを一体として検討するデザインの考え方です。同じ色でも素材や仕上げによって印象が変わります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "VMD",
+    "CMF",
+    "SD法",
+    "CUD"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "CMF"
+  },
+  {
+   "id": "new-ccs-life-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "キッチン用品や医療用品に白が多く使われる理由として、適切なものはどれですか。",
+   "sentence": "キッチン用品や医療用品に白が多く使われる理由として、適切なものはどれですか。",
+   "explanation": "白は清潔さや純粋さを感じさせやすいため、衛生的であることが求められる製品によく使われます。汚れはむしろ目立ちやすい色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "汚れが目立たないため",
+    "重厚な印象を与えるため",
+    "清潔感を感じさせやすいため",
+    "暖かさを感じさせやすいため"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "清潔感を感じさせやすいため"
+  },
+  {
+   "id": "new-ccs-life-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "子ども部屋に鮮やかな色を使うときの注意として、適切なものはどれですか。",
+   "sentence": "子ども部屋に鮮やかな色を使うときの注意として、適切なものはどれですか。",
+   "explanation": "鮮やかな色は楽しい雰囲気をつくりますが、広い面積に使うと刺激が強くなりすぎます。小物やアクセントに使う、彩度を少し抑えるなどの調整が大切です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "鮮やかな色ほど、広い面積に使うとよい",
+    "刺激が強すぎないよう、面積や彩度を抑える",
+    "暗い色だけで、落ち着いてまとめる",
+    "白一色にして、色を使わないようにする"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "刺激が強すぎないよう、面積や彩度を抑える"
+  },
+  {
+   "id": "new-ccs-life-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "冠婚葬祭などフォーマルな場の服装に、多く使われる色はどれですか。",
+   "sentence": "冠婚葬祭などフォーマルな場の服装に、多く使われる色はどれですか。",
+   "explanation": "フォーマルな場では、落ち着きや格式を感じさせる黒や紺などの暗い色が多く使われます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "蛍光色",
+    "鮮やかな黄",
+    "淡いピンク",
+    "黒や紺などの暗い色"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "黒や紺などの暗い色"
+  },
+  {
+   "id": "new-ccs-life-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "スカーフなどで顔の近くに明るい色を使うと、どのような効果が期待できますか。",
+   "sentence": "スカーフなどで顔の近くに明るい色を使うと、どのような効果が期待できますか。",
+   "explanation": "顔の近くに明るい色を置くと、その明るさが顔周りの印象にも影響し、明るく華やかに見せる効果が期待できます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "medium"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "顔周りを明るく見せる",
+    "体を大きく見せる",
+    "服の素材感を変える",
+    "足元を引き締める"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "顔周りを明るく見せる"
+  },
+  {
+   "id": "new-ccs-life-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "インテリアで、同じ色でも素材によって印象が変わる例として適切なものはどれですか。",
+   "sentence": "インテリアで、同じ色でも素材によって印象が変わる例として適切なものはどれですか。",
+   "explanation": "光沢のある素材は光を強く反射し、明るく硬い、シャープな印象になりやすい一方、布などのつやのない素材は柔らかく落ち着いた印象になりやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "布の素材は、どの色も暗く見えやすい",
+    "木の素材は、時間がたっても色が変わらない",
+    "光沢のある素材は、明るく硬い印象になりやすい",
+    "素材の違いは、色の印象に影響しない"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "光沢のある素材は、明るく硬い印象になりやすい"
+  },
+  {
+   "id": "new-ccs-life-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "家電製品に、白や黒、灰色などの無彩色が多く使われる理由として適切なものはどれですか。",
+   "sentence": "家電製品に、白や黒、灰色などの無彩色が多く使われる理由として適切なものはどれですか。",
+   "explanation": "無彩色はどんな色とも合わせやすいため、部屋のインテリアを選ばずに置きやすく、長く使う家電製品に多く採用されています。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "製造する色の種類を増やすため",
+    "さまざまなインテリアに合わせやすいため",
+    "目立たせて注意を引くため",
+    "温かみのある印象を出すため"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "さまざまなインテリアに合わせやすいため"
+  },
+  {
+   "id": "new-ccs-life-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "夏に向けた部屋の模様替えで、涼しげな印象をつくる色の使い方として適切なものはどれですか。",
+   "sentence": "夏に向けた部屋の模様替えで、涼しげな印象をつくる色の使い方として適切なものはどれですか。",
+   "explanation": "青や青緑などの寒色や白は涼しさを感じさせやすいため、カーテンやクッションなどに取り入れると夏らしい涼しげな印象になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "暗い暖色を多く使う",
+    "厚手の素材で暖色を増やす",
+    "照明を電球色に変える",
+    "寒色系や白を取り入れる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "寒色系や白を取り入れる"
+  },
+  {
+   "id": "new-ccs-life-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "黒い服が引き締まって見える理由として、適切なものはどれですか。",
+   "sentence": "黒い服が引き締まって見える理由として、適切なものはどれですか。",
+   "explanation": "明度の低い色は収縮して小さく見えやすいため、黒い服は体を引き締めて見せる効果があります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "明度が低く、収縮して見えやすいため",
+    "彩度が高く、目立つため",
+    "暖色で、近くに見えるため",
+    "光沢が強く、反射するため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "明度が低く、収縮して見えやすいため"
+  },
+  {
+   "id": "new-ccs-life-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.lifestyle.new",
+   "categoryId": "ccs.lifestyle",
+   "prompt": "食卓の照明に、電球色の光がよく使われる理由として適切なものはどれですか。",
+   "sentence": "食卓の照明に、電球色の光がよく使われる理由として適切なものはどれですか。",
+   "explanation": "電球色の光は色温度が低く赤みを帯びているため、温かみがあり、料理の赤や黄みの色をおいしそうに見せやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "料理の色を青白く見せるため",
+    "温かみがあり、料理をおいしそうに見せやすいため",
+    "消費する電力を必ず減らせるため",
+    "部屋を広く見せるため"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "温かみがあり、料理をおいしそうに見せやすいため"
+  },
+  {
+   "id": "new-ccs-biz-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "流行色が商品として店頭に並ぶまでの流れを、順番どおりに並べてください。",
+   "sentence": "流行色が商品として店頭に並ぶまでの流れを、順番どおりに並べてください。",
+   "explanation": "流行色はシーズンのかなり前に方向性が選定され、まず糸や生地などの素材の色が企画されます。続いて製品の色が企画され、最後に店頭で販売されます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "流行色の方向性が選定される",
+    "糸や生地の色が企画される",
+    "製品の色が企画される",
+    "店頭で販売される"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "流行色の方向性が選定される → 糸や生地の色が企画される → 製品の色が企画される → 店頭で販売される",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-biz-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "色の好みを調べる市場調査の手順を、順番どおりに並べてください。",
+   "sentence": "色の好みを調べる市場調査の手順を、順番どおりに並べてください。",
+   "explanation": "調査では、まず何を知りたいかという目的を決め、それに合った方法と対象を選びます。そのうえで調査を行い、結果を分析して報告します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "調査の目的を決める",
+    "調査の方法と対象を決める",
+    "調査を実施する",
+    "結果を分析して報告する"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "調査の目的を決める → 調査の方法と対象を決める → 調査を実施する → 結果を分析して報告する",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-biz-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "売り場で商品を目立たせたいとき、色について有効な考え方はどれですか。",
+   "sentence": "売り場で商品を目立たせたいとき、色について有効な考え方はどれですか。",
+   "explanation": "周りの商品と色相や明度、彩度に差をつけると、商品が背景から浮き上がって目立ちます。周りと同じ色では埋もれてしまいます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "周りの商品と色の差をつける",
+    "周りの商品と同じ色にする",
+    "色をできるだけ淡くする",
+    "灰色だけにそろえる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "周りの商品と色の差をつける"
+  },
+  {
+   "id": "new-ccs-biz-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "パッケージの色で商品の特徴を伝える例として、適切なものはどれですか。",
+   "sentence": "パッケージの色で商品の特徴を伝える例として、適切なものはどれですか。",
+   "explanation": "緑は植物や自然を連想させやすいため、自然素材や健康を打ち出す商品のパッケージによく使われます。色の連想を生かすと、商品の特徴を一目で伝えやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "黒で甘さを伝える",
+    "灰色で新鮮さを伝える",
+    "茶色で冷たさを伝える",
+    "緑で自然や健康を連想させる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "緑で自然や健康を連想させる"
+  },
+  {
+   "id": "new-ccs-biz-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "定番色と季節限定色の両方を用意する目的として、適切なものはどれですか。",
+   "sentence": "定番色と季節限定色の両方を用意する目的として、適切なものはどれですか。",
+   "explanation": "定番色で安定した需要を保ちながら、季節限定色で新鮮さや話題性を出すことで、繰り返し購入してもらうきっかけをつくれます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "すべての商品を同じ色にそろえるため",
+    "安定した売れ筋を保ちつつ、新しさも出すため",
+    "季節に関係なく色を固定するため",
+    "色の数を減らして生産を楽にするため"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "安定した売れ筋を保ちつつ、新しさも出すため"
+  },
+  {
+   "id": "new-ccs-biz-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "コーポレートカラーの説明として、適切なものはどれですか。",
+   "sentence": "コーポレートカラーの説明として、適切なものはどれですか。",
+   "explanation": "コーポレートカラーは企業を象徴する色で、ロゴや看板、印刷物などに一貫して使うことで、企業のイメージを人々に印象づけます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "社員がそれぞれ好きな色",
+    "毎年入れ替える流行色",
+    "企業のロゴや看板などに一貫して使う色",
+    "製品の試作だけに使う色"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "企業のロゴや看板などに一貫して使う色"
+  },
+  {
+   "id": "new-ccs-biz-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "商品の色の売れ行きを、販売データで調べる利点として適切なものはどれですか。",
+   "sentence": "商品の色の売れ行きを、販売データで調べる利点として適切なものはどれですか。",
+   "explanation": "販売データからは、実際にどの色がどれだけ選ばれたかという傾向が分かります。なぜその色が選ばれたかという理由は、インタビューなどで補って調べます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "実際に選ばれた色の傾向が分かる",
+    "その色が好まれる理由が詳しく分かる",
+    "商品の色名が自動的に決まる",
+    "売り場の照明の条件が分かる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "実際に選ばれた色の傾向が分かる"
+  },
+  {
+   "id": "new-ccs-biz-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "店舗の照明について、商品の色に配慮した考え方として適切なものはどれですか。",
+   "sentence": "店舗の照明について、商品の色に配慮した考え方として適切なものはどれですか。",
+   "explanation": "照明の演色性が低いと、商品の色が実際と違って見え、購入後の印象の違いにつながります。商品の色を正しく見せるには、演色性の高い照明が適しています。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "照明は色に関係しないので考えない",
+    "売り場全体を暗い照明にそろえる",
+    "色温度の高い照明だけを使う",
+    "演色性の高い照明で、商品の色を正しく見せる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "演色性の高い照明で、商品の色を正しく見せる"
+  },
+  {
+   "id": "new-ccs-biz-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "若い女性をターゲットにしたスイーツのパッケージに向く配色として、最も適切なものはどれですか。",
+   "sentence": "若い女性をターゲットにしたスイーツのパッケージに向く配色として、最も適切なものはどれですか。",
+   "explanation": "淡いピンクや明るい暖色は、かわいらしさや甘さを感じさせやすく、スイーツのイメージやターゲットの好みに合わせやすい配色です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "medium"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "黒と紺の重厚な配色",
+    "淡いピンクや明るい暖色の配色",
+    "灰色だけの配色",
+    "暗い緑と茶の配色"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "淡いピンクや明るい暖色の配色"
+  },
+  {
+   "id": "new-ccs-biz-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "高級感を出したいパッケージの配色として、適切なものはどれですか。",
+   "sentence": "高級感を出したいパッケージの配色として、適切なものはどれですか。",
+   "explanation": "黒や深い色は重厚さや格式を感じさせ、金色などをアクセントとして少し加えると、高級感を表しやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "蛍光色を多く使う",
+    "明るい黄と黄緑を多く使う",
+    "淡い水色だけでまとめる",
+    "黒や深い色に、金色を少し合わせる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "黒や深い色に、金色を少し合わせる"
+  },
+  {
+   "id": "new-ccs-biz-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "競合商品と比べて自社商品の色を決めるときの考え方として、適切なものはどれですか。",
+   "sentence": "競合商品と比べて自社商品の色を決めるときの考え方として、適切なものはどれですか。",
+   "explanation": "市場で競合商品がどんな色を使っているかを把握し、自社商品が埋もれず特徴が伝わる色を選ぶと、差別化につながります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "市場での位置づけを見て、違いが出る色を選ぶ",
+    "競合商品と同じ色にして、なじませる",
+    "色は売れ行きに関係しないので、後回しにする",
+    "毎月違う色に変えて、様子を見る"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "市場での位置づけを見て、違いが出る色を選ぶ"
+  },
+  {
+   "id": "new-ccs-biz-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.business.new",
+   "categoryId": "ccs.business",
+   "prompt": "商品のカラーバリエーションに付ける色名の工夫として、適切なものはどれですか。",
+   "sentence": "商品のカラーバリエーションに付ける色名の工夫として、適切なものはどれですか。",
+   "explanation": "色のイメージが伝わる色名を付けると、商品の魅力が伝わりやすくなり、選ぶ楽しさも生まれます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色と関係のない名前を付ける",
+    "すべて同じ名前にする",
+    "色のイメージが伝わる名前を付ける",
+    "番号だけで区別する"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "色のイメージが伝わる名前を付ける"
+  },
+  {
+   "id": "new-ccs-env-01",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "白い背景の上で見えやすい順に、色見本を並べてください（背景との明度差が大きい順）。",
+   "sentence": "白い背景の上で見えやすい順に、色見本を並べてください（背景との明度差が大きい順）。",
+   "explanation": "白い背景の上では、明度の低い色ほど背景との明度差が大きくなり、見えやすくなります。明るいクリームイエローは白との差が小さく、最も見えにくくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "ネービーブルー",
+    "群青色",
+    "若竹色",
+    "クリームイエロー"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "ネービーブルー → 群青色 → 若竹色 → クリームイエロー",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "見えやすい",
+     "見えにくい"
+    ],
+    "choiceColorRefs": [
+     "c3-conventional-055",
+     "c3-conventional-022",
+     "c3-conventional-013",
+     "c3-conventional-041"
+    ]
+   }
+  },
+  {
+   "id": "new-ccs-env-02",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "安全を示す色の使い方で、禁止や停止を表す色はどれですか。",
+   "sentence": "安全を示す色の使い方で、禁止や停止を表す色はどれですか。",
+   "explanation": "安全色では、赤が禁止・停止や防火を表します。黄は注意、緑は安全状態や避難、青は指示などを表します。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "緑",
+    "赤",
+    "青",
+    "黄"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "赤"
+  },
+  {
+   "id": "new-ccs-env-03",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "安全を示す色の使い方で、指示を表す色はどれですか。",
+   "sentence": "安全を示す色の使い方で、指示を表す色はどれですか。",
+   "explanation": "安全色の青は、「保護具を着用すること」などの指示を表すのに使われます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤",
+    "黄",
+    "緑",
+    "青"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "青"
+  },
+  {
+   "id": "new-ccs-env-04",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "安全を示す色の使い方で、注意を表す色はどれですか。",
+   "sentence": "安全を示す色の使い方で、注意を表す色はどれですか。",
+   "explanation": "安全色の黄は注意を表し、つまずきやすい段差や、ぶつかりやすい場所などの表示に使われます。黒との縞模様にして、より目立たせることもあります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "黄",
+    "青",
+    "緑",
+    "赤紫"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "黄"
+  },
+  {
+   "id": "new-ccs-env-05",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "色覚の多様性に配慮した地図の工夫として、適切なものはどれですか。",
+   "sentence": "色覚の多様性に配慮した地図の工夫として、適切なものはどれですか。",
+   "explanation": "色だけで区別すると、色を見分けにくい人には伝わりません。模様や記号、文字を組み合わせると、誰にとっても分かりやすい地図になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "似た色どうしを隣に並べる",
+    "凡例をなくして色だけで示す",
+    "色に加えて模様や記号を使う",
+    "色数をできるだけ増やす"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "色に加えて模様や記号を使う"
+  },
+  {
+   "id": "new-ccs-env-06",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "高齢者に配慮した表示の色の組合せとして、適切なものはどれですか。",
+   "sentence": "高齢者に配慮した表示の色の組合せとして、適切なものはどれですか。",
+   "explanation": "高齢になると、明度差の小さい色や、青と紫、黒と紺など暗い色どうしの区別がつきにくくなります。明度差を大きくすると見分けやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "明度差を大きくした組合せ",
+    "青と紫の組合せ",
+    "淡い色どうしの組合せ",
+    "黒と紺の組合せ"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "明度差を大きくした組合せ"
+  },
+  {
+   "id": "new-ccs-env-07",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "景観に配慮した建物の色彩計画で、最初に行うこととして適切なものはどれですか。",
+   "sentence": "景観に配慮した建物の色彩計画で、最初に行うこととして適切なものはどれですか。",
+   "explanation": "景観に調和させるには、まず周辺の建物や自然の色彩、環境を調べ、その特徴を踏まえて色を選ぶことが大切です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "最も目立つ色を選ぶ",
+    "その年の流行色を採用する",
+    "色を決めてから周辺を見る",
+    "周辺の色彩や環境を調べる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "周辺の色彩や環境を調べる"
+  },
+  {
+   "id": "new-ccs-env-08",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "公園のベンチや柵などに、彩度を抑えた色が多く使われる理由として適切なものはどれですか。",
+   "sentence": "公園のベンチや柵などに、彩度を抑えた色が多く使われる理由として適切なものはどれですか。",
+   "explanation": "公共の設備は景観の一部として長く使われるため、周囲の自然や街並みになじみやすい、彩度を抑えた色が多く使われます。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "周囲の景観になじみやすいため",
+    "汚れが見えなくなるため",
+    "塗料が少なくて済むため",
+    "夜に光って見えるため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "周囲の景観になじみやすいため"
+  },
+  {
+   "id": "new-ccs-env-09",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "街の案内サインで、色以外の手段で情報を伝える工夫として適切なものはどれですか。",
+   "sentence": "街の案内サインで、色以外の手段で情報を伝える工夫として適切なものはどれですか。",
+   "explanation": "ピクトグラムは言葉や色に頼らず、形で情報を伝えられるため、外国の人や色を見分けにくい人にも分かりやすい案内になります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "文字をできるだけ小さくする",
+    "色の種類を増やして区別する",
+    "サインの数をできるだけ増やす",
+    "ピクトグラム（図記号）を使う"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "ピクトグラム（図記号）を使う"
+  },
+  {
+   "id": "new-ccs-env-10",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "自然の緑が多い場所で、景観と調和しやすい建物の色はどれですか。",
+   "sentence": "自然の緑が多い場所で、景観と調和しやすい建物の色はどれですか。",
+   "explanation": "土や木の幹の色に近い、彩度を抑えた黄赤系などの暖色は、自然の緑と調和しやすい色です。鮮やかな色は自然の中で浮いて見えやすくなります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "鮮やかな赤紫",
+    "彩度を抑えた暖色系の色",
+    "蛍光色の黄緑",
+    "鮮やかな青"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "彩度を抑えた暖色系の色"
+  },
+  {
+   "id": "new-ccs-env-11",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "夜間の街の景観で、照明の光の色を考える理由として適切なものはどれですか。",
+   "sentence": "夜間の街の景観で、照明の光の色を考える理由として適切なものはどれですか。",
+   "explanation": "夜は照明の光が街の印象をつくります。光の色や色温度によって、温かい雰囲気や落ち着いた雰囲気など、景観の印象が大きく変わります。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "夜は色が見えないので考えなくてよい",
+    "照明の色は昼の景観にだけ影響する",
+    "光の色が、建物や街の印象を大きく変えるため",
+    "照明は明るさだけを考えればよいため"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "光の色が、建物や街の印象を大きく変えるため"
+  },
+  {
+   "id": "new-ccs-env-12",
+   "version": 1,
+   "grade": "cc-standard",
+   "examStage": "cc",
+   "skillId": "ccs.environment.new",
+   "categoryId": "ccs.environment",
+   "prompt": "駅の床に貼る誘導サインの色を決めるときに、特に配慮したいことはどれですか。",
+   "sentence": "駅の床に貼る誘導サインの色を決めるときに、特に配慮したいことはどれですか。",
+   "explanation": "誘導サインは、床の色との明度差が小さいと見落とされやすくなります。視力が弱い人や高齢者にも見つけやすいよう、明度差を十分にとることが大切です。",
+   "difficulty": "foundation",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "床の色との明度差を十分にとる",
+    "床と同じ色にして目立たせない",
+    "淡い色どうしでやさしくまとめる",
+    "色の数をできるだけ増やす"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "床の色との明度差を十分にとる"
+  }
+ ]
+}

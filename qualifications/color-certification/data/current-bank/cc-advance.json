@@ -1,0 +1,1992 @@
+{
+ "format": "power-color-cc-advance-runtime-v1",
+ "grade": "cc-advance",
+ "examStage": "cc",
+ "productionApproved": false,
+ "notice": "Claudeが作成した学習用の問題。公開前に内容の確認が必要。",
+ "skills": [
+  {
+   "id": "cca.science.new",
+   "label": "光・照明・色覚の科学",
+   "categoryId": "cca.science"
+  },
+  {
+   "id": "cca.measurement.new",
+   "label": "測色と表色系の応用",
+   "categoryId": "cca.measurement"
+  },
+  {
+   "id": "cca.reproduction.new",
+   "label": "色の再現",
+   "categoryId": "cca.reproduction"
+  },
+  {
+   "id": "cca.psychology.new",
+   "label": "色彩心理の応用",
+   "categoryId": "cca.psychology"
+  },
+  {
+   "id": "cca.design.new",
+   "label": "配色とデザイン実務",
+   "categoryId": "cca.design"
+  },
+  {
+   "id": "cca.business.new",
+   "label": "色彩とビジネス",
+   "categoryId": "cca.business"
+  },
+  {
+   "id": "cca.environment.new",
+   "label": "環境色彩とUD",
+   "categoryId": "cca.environment"
+  }
+ ],
+ "questions": [
+  {
+   "id": "new-cca-sci-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "網膜で受け取った光の信号が脳へ向かう順に、細胞や神経を並べてください。",
+   "sentence": "網膜で受け取った光の信号が脳へ向かう順に、細胞や神経を並べてください。",
+   "explanation": "光は錐体などの視細胞で受け取られ、信号は双極細胞を経て神経節細胞に伝わります。神経節細胞の軸索が集まったものが視神経で、信号を脳へ送ります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "錐体",
+    "双極細胞",
+    "神経節細胞",
+    "視神経"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "錐体 → 双極細胞 → 神経節細胞 → 視神経",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-sci-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "等色関数の説明として、適切なものはどれですか。",
+   "sentence": "等色関数の説明として、適切なものはどれですか。",
+   "explanation": "等色関数は、各波長の光が三刺激値X・Y・Zにどれだけ寄与するかを表した関数で、標準観測者の色の感じ方を数値化したものです。光源の分布は分光分布、物体の反射は分光反射率です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "光源が各波長の光をどれだけ出すかの分布",
+    "各波長の光が三刺激値にどれだけ寄与するかの関数",
+    "物体が各波長の光をどれだけ反射するかの割合",
+    "各色をどれだけの人が好むかを表した関数"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "各波長の光が三刺激値にどれだけ寄与するかの関数"
+  },
+  {
+   "id": "new-cca-sci-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "網膜の錐体のうち、S錐体の数はL錐体やM錐体と比べてどうですか。",
+   "sentence": "網膜の錐体のうち、S錐体の数はL錐体やM錐体と比べてどうですか。",
+   "explanation": "S錐体は錐体全体の中でわずかな割合しかなく、L錐体やM錐体に比べてずっと少ないことが知られています。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "ずっと多い",
+    "ほぼ同じ",
+    "ずっと少ない",
+    "まったく存在しない"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "ずっと少ない"
+  },
+  {
+   "id": "new-cca-sci-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "明るい場所での比視感度が最大になる波長は、およそどれですか。",
+   "sentence": "明るい場所での比視感度が最大になる波長は、およそどれですか。",
+   "explanation": "明所視の比視感度は約555nmで最大になり、黄緑の光を最も明るく感じます。暗所視では杆体が働くため、最大になる波長は約507nmへ移ります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "約555nm",
+    "約400nm",
+    "約700nm",
+    "約507nm"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "約555nm"
+  },
+  {
+   "id": "new-cca-sci-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "暗い場所での比視感度が最大になる波長は、およそどれですか。",
+   "sentence": "暗い場所での比視感度が最大になる波長は、およそどれですか。",
+   "explanation": "暗所視では杆体が主に働き、比視感度は約507nmで最大になります。明所視の約555nmより短い波長に移るため、暗くなると青緑系の色が相対的に明るく見えます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "約555nm",
+    "約650nm",
+    "約450nm",
+    "約507nm"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "約507nm"
+  },
+  {
+   "id": "new-cca-sci-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "光の三原色を適切な強さで重ねると白く見えるのは、眼の中でどのようなことが起きているためですか。",
+   "sentence": "光の三原色を適切な強さで重ねると白く見えるのは、眼の中でどのようなことが起きているためですか。",
+   "explanation": "色の感じ方は3種類の錐体の反応の割合で決まります。3種類の錐体が白に相当する割合で反応すると白く感じられるため、赤・緑・青の光の重ね合わせで白が見えます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "3種類の錐体が、白に相当する割合で反応する",
+    "杆体だけが反応して、明るさを感じる",
+    "S錐体だけが強く反応する",
+    "どの錐体も反応しなくなる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "3種類の錐体が、白に相当する割合で反応する"
+  },
+  {
+   "id": "new-cca-sci-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "波長が約530nmの単色光は、何色に見えますか。",
+   "sentence": "波長が約530nmの単色光は、何色に見えますか。",
+   "explanation": "約530nm付近の単色光は緑に見えます。おおよそ、約450nm付近は青、約580nm付近は黄、約650nm付近は赤に見えます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤",
+    "緑",
+    "青紫",
+    "黄赤"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "緑"
+  },
+  {
+   "id": "new-cca-sci-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "照明が明るくなるほど、同じ物の色がより鮮やかに見える現象を何といいますか。",
+   "sentence": "照明が明るくなるほど、同じ物の色がより鮮やかに見える現象を何といいますか。",
+   "explanation": "照明が明るくなるほど色がより鮮やかに感じられる現象をハント効果といいます。屋外の強い日差しの下で色が鮮やかに見えるのは、この効果の一例です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "アブニー効果",
+    "リープマン効果",
+    "ハント効果",
+    "マッハバンド"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "ハント効果"
+  },
+  {
+   "id": "new-cca-sci-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "照明が明るくなるほど、明暗の差がより大きく感じられる現象を何といいますか。",
+   "sentence": "照明が明るくなるほど、明暗の差がより大きく感じられる現象を何といいますか。",
+   "explanation": "照明が明るくなるほど明るい部分はより明るく、暗い部分はより暗く感じられ、コントラストが強まって見える現象をスティーブンス効果といいます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "ハント効果",
+    "ベゾルト効果",
+    "プルキンエ現象",
+    "スティーブンス効果"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "スティーブンス効果"
+  },
+  {
+   "id": "new-cca-sci-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.science.new",
+   "categoryId": "cca.science",
+   "prompt": "白色光をプリズムに通したとき、最も大きく曲がる（屈折する）光の色はどれですか。",
+   "sentence": "白色光をプリズムに通したとき、最も大きく曲がる（屈折する）光の色はどれですか。",
+   "explanation": "ガラスなどでは波長の短い光ほど大きく屈折します。そのため、プリズムで分けた光は紫が最も大きく曲がり、赤が最も曲がりが小さくなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "紫",
+    "赤",
+    "黄",
+    "緑"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "紫"
+  },
+  {
+   "id": "new-cca-meas-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "L*a*b*を使って2色の色差ΔE*abを求める手順を、順番どおりに並べてください。",
+   "sentence": "L*a*b*を使って2色の色差ΔE*abを求める手順を、順番どおりに並べてください。",
+   "explanation": "色差ΔE*abは、L*a*b*空間での2点間の距離です。2色の値の差を求め、それぞれを2乗して足し合わせ、その平方根をとって計算します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "2色のL*・a*・b*を求める",
+    "それぞれの差ΔL*・Δa*・Δb*を求める",
+    "3つの差を2乗して足し合わせる",
+    "平方根をとってΔE*abを得る"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "2色のL*・a*・b*を求める → それぞれの差ΔL*・Δa*・Δb*を求める → 3つの差を2乗して足し合わせる → 平方根をとってΔE*abを得る",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-meas-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "表色系に関する出来事を、年代の古い順に並べてください。",
+   "sentence": "表色系に関する出来事を、年代の古い順に並べてください。",
+   "explanation": "マンセル表色系は1905年に発表され、XYZ表色系は1931年にCIEが定めました。その後1943年にマンセル修正表色系が発表され、L*a*b*は1976年にCIEが定めました。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "マンセル表色系の発表",
+    "CIEのXYZ表色系",
+    "マンセル修正表色系",
+    "CIEのL*a*b*"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "マンセル表色系の発表 → CIEのXYZ表色系 → マンセル修正表色系 → CIEのL*a*b*",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "古い",
+     "新しい"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-meas-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "L*a*b*で求めるクロマC*abの説明として、適切なものはどれですか。",
+   "sentence": "L*a*b*で求めるクロマC*abの説明として、適切なものはどれですか。",
+   "explanation": "C*abはa*b*平面上での原点からの距離で、√(a*²＋b*²)で求め、彩度（鮮やかさ）に相当します。色相に相当するのは色相角h、2色の差は色差ΔE*abです。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "明度に相当する、L*軸上の高さ",
+    "彩度に相当する、原点からの距離",
+    "色相に相当する、+a*軸からの角度",
+    "2色の差に相当する、空間内の距離"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "彩度に相当する、原点からの距離"
+  },
+  {
+   "id": "new-cca-meas-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "xy色度図だけでは表せない色の属性はどれですか。",
+   "sentence": "xy色度図だけでは表せない色の属性はどれですか。",
+   "explanation": "xy色度座標は色みの種類と鮮やかさにあたる色度だけを表し、明るさは表しません。明るさまで表すには、Yを加えたYxyで表します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相に相当する情報",
+    "彩度に相当する情報",
+    "明るさ",
+    "主波長"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "明るさ"
+  },
+  {
+   "id": "new-cca-meas-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "xy色度図で、白色点から色度点の方向に線を延ばしてスペクトル軌跡と交わる点の波長を何といいますか。",
+   "sentence": "xy色度図で、白色点から色度点の方向に線を延ばしてスペクトル軌跡と交わる点の波長を何といいますか。",
+   "explanation": "白色点から色度点を通る直線がスペクトル軌跡と交わる点の波長を主波長といい、色相に相当します。紫や赤紫のように純紫軌跡側にある色は、反対方向に延ばした補色主波長で表します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "補色主波長",
+    "刺激純度",
+    "相関色温度",
+    "主波長"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "主波長"
+  },
+  {
+   "id": "new-cca-meas-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "色度点が、白色点からスペクトル軌跡までのどのくらいの位置にあるかを表す値を何といいますか。",
+   "sentence": "色度点が、白色点からスペクトル軌跡までのどのくらいの位置にあるかを表す値を何といいますか。",
+   "explanation": "刺激純度は、白色点から色度点までの距離と、白色点からスペクトル軌跡までの距離の比で、彩度に相当する値です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "刺激純度",
+    "主波長",
+    "明度",
+    "色相角"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "刺激純度"
+  },
+  {
+   "id": "new-cca-meas-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "同じ試料でも、測色の幾何条件が違うと測定値が変わる主な理由はどれですか。",
+   "sentence": "同じ試料でも、測色の幾何条件が違うと測定値が変わる主な理由はどれですか。",
+   "explanation": "試料の表面の光沢やきめによって、反射光の出方は方向によって変わります。照明と受光の角度（幾何条件）が違うと受け取る光が変わるため、測定値も変わります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "測定機器の外装の色が、それぞれ違っているため",
+    "光沢などで、反射光の出方が方向によって違うため",
+    "測定のたびに、試料に付ける色名が変わるため",
+    "測定する季節や時刻によって試料が変わるため"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "光沢などで、反射光の出方が方向によって違うため"
+  },
+  {
+   "id": "new-cca-meas-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "マンセル表色系の明度Vと、L*a*b*のL*について、適切な説明はどれですか。",
+   "sentence": "マンセル表色系の明度Vと、L*a*b*のL*について、適切な説明はどれですか。",
+   "explanation": "マンセル明度VとL*a*b*のL*は、どちらも色の明るさの感覚に対応するように作られた値で、数値が大きいほど明るい色を表します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "どちらも色相を表す値である",
+    "どちらも彩度を表す値である",
+    "どちらも明るさに対応する値である",
+    "どちらも光源の色温度を表す値である"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "どちらも明るさに対応する値である"
+  },
+  {
+   "id": "new-cca-meas-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "色差式CIEDE2000が作られた主な目的はどれですか。",
+   "sentence": "色差式CIEDE2000が作られた主な目的はどれですか。",
+   "explanation": "L*a*b*空間は完全に均等ではないため、ΔE*abの値と見た目の色の差は色の領域によって食い違います。CIEDE2000は、その食い違いを補正するために作られた色差式です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "ΔE*abより、見た目の色の差に近い値を得るため",
+    "測った色に、色名を自動的に付けるため",
+    "光源の色温度を、正確に測るため",
+    "印刷に使うインキの量を、減らすため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "ΔE*abより、見た目の色の差に近い値を得るため"
+  },
+  {
+   "id": "new-cca-meas-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.measurement.new",
+   "categoryId": "cca.measurement",
+   "prompt": "製品の色の管理で、色差の許容範囲をあらかじめ決めておく目的はどれですか。",
+   "sentence": "製品の色の管理で、色差の許容範囲をあらかじめ決めておく目的はどれですか。",
+   "explanation": "色は製造のたびにわずかにずれます。どこまでのずれなら合格とするかを色差の数値で決めておくと、関係者の間で判断の基準を共有できます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色の測定を不要にするため",
+    "製品の色名を決めるため",
+    "合格とする色のずれの基準を共有するため",
+    "色見本を使わずに済ませるため"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "合格とする色のずれの基準を共有するため"
+  },
+  {
+   "id": "new-cca-rep-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "デジタルデータから印刷物ができるまでの流れを、順番どおりに並べてください。",
+   "sentence": "デジタルデータから印刷物ができるまでの流れを、順番どおりに並べてください。",
+   "explanation": "画像はRGBで作成・調整し、印刷に合わせてCMYKに変換します。本番の前に校正刷りで色を確認し、必要があれば修正してから本印刷を行います。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "RGBで画像を作成・調整する",
+    "印刷用にCMYKへ変換する",
+    "校正刷りで色を確認する",
+    "本番の印刷を行う"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "RGBで画像を作成・調整する → 印刷用にCMYKへ変換する → 校正刷りで色を確認する → 本番の印刷を行う",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-rep-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "減法混色の色材のシアンが、主に吸収する光はどれですか。",
+   "sentence": "減法混色の色材のシアンが、主に吸収する光はどれですか。",
+   "explanation": "シアンは赤の光を吸収し、緑と青の光を反射（透過）するため、シアンに見えます。マゼンタは緑、イエローは青の光を主に吸収します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "青の光",
+    "緑の光",
+    "赤の光",
+    "すべての光"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "赤の光"
+  },
+  {
+   "id": "new-cca-rep-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "減法混色の色材のイエローが、主に吸収する光はどれですか。",
+   "sentence": "減法混色の色材のイエローが、主に吸収する光はどれですか。",
+   "explanation": "イエローは青の光を吸収し、赤と緑の光を反射（透過）します。赤と緑の光は混ざると黄に見えるため、イエローに見えます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "青の光",
+    "赤の光",
+    "緑の光",
+    "黄の光"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "青の光"
+  },
+  {
+   "id": "new-cca-rep-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "異なる機器の間で色を合わせるために、各機器の色の特性を記述したデータを何といいますか。",
+   "sentence": "異なる機器の間で色を合わせるために、各機器の色の特性を記述したデータを何といいますか。",
+   "explanation": "ICCプロファイルは、ディスプレイやプリンターなど各機器の色の再現特性を記述したデータで、カラーマネジメントで機器間の色を変換するために使われます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "JPEG",
+    "ピクセル",
+    "網点",
+    "ICCプロファイル"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "ICCプロファイル"
+  },
+  {
+   "id": "new-cca-rep-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "液晶ディスプレイが、小さな赤・緑・青の点で色を表すしくみに利用している混色はどれですか。",
+   "sentence": "液晶ディスプレイが、小さな赤・緑・青の点で色を表すしくみに利用している混色はどれですか。",
+   "explanation": "液晶ディスプレイは、細かく並んだ赤・緑・青の小さな点（サブピクセル）の光の強さを変え、離れて見たときに眼の中で混ざる併置加法混色で色を表します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "減法混色",
+    "併置加法混色",
+    "継時加法混色",
+    "色陰現象"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "併置加法混色"
+  },
+  {
+   "id": "new-cca-rep-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "プリンターで再現できない色をもつ画像を印刷するとき、一般にどのように処理されますか。",
+   "sentence": "プリンターで再現できない色をもつ画像を印刷するとき、一般にどのように処理されますか。",
+   "explanation": "出力機器の色域を超える色は、再現できる範囲の色に置き換えて出力されます。この処理を色域マッピング（ガマットマッピング）といいます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "そのままの色で、正確に再現して出す",
+    "すべて白に置き換えて、空白にして出す",
+    "その部分は、印刷せずに飛ばして出す",
+    "再現できる範囲の、近い色に置き換えて出す"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "再現できる範囲の、近い色に置き換えて出す"
+  },
+  {
+   "id": "new-cca-rep-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "網点印刷で、スクリーン線数を高くするとどのようになりますか。",
+   "sentence": "網点印刷で、スクリーン線数を高くするとどのようになりますか。",
+   "explanation": "スクリーン線数が高いほど網点が細かくなり、画像をより細かくなめらかに表現できます。ただし、紙や印刷方式に合った線数を選ぶ必要があります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "より細かく、なめらかに表現できる",
+    "使える色の数が少なくなる",
+    "色が全体に濃くなる",
+    "インキが乾きやすくなる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "より細かく、なめらかに表現できる"
+  },
+  {
+   "id": "new-cca-rep-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "印刷物と画面の色を見比べるとき、モニターの白色点を観察条件に合わせる理由はどれですか。",
+   "sentence": "印刷物と画面の色を見比べるとき、モニターの白色点を観察条件に合わせる理由はどれですか。",
+   "explanation": "画面の白と、印刷物を照らす光の下での紙の白の見え方が違うと、ほかの色も比べにくくなります。白色点をそろえることで、画面と印刷物の色を比較しやすくなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "画面全体をより明るく見せるため",
+    "画面と紙の白をそろえ、色を比べやすくするため",
+    "モニターの寿命を長くするため",
+    "表示できる色の数を増やすため"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "画面と紙の白をそろえ、色を比べやすくするため"
+  },
+  {
+   "id": "new-cca-rep-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "ディスプレイのガンマ（γ）を調整する目的として、適切なものはどれですか。",
+   "sentence": "ディスプレイのガンマ（γ）を調整する目的として、適切なものはどれですか。",
+   "explanation": "ガンマは、入力された値と実際に表示される明るさの関係を表すものです。これを調整すると、暗い部分から明るい部分までの階調を正しく再現できます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "画面に表示される色相を、まとめて変える",
+    "入力値と表示の明るさの関係を整え、階調を正しく出す",
+    "画面の大きさを、拡大して表示する",
+    "画面の解像度を、自動的に上げる"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "入力値と表示の明るさの関係を整え、階調を正しく出す"
+  },
+  {
+   "id": "new-cca-rep-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.reproduction.new",
+   "categoryId": "cca.reproduction",
+   "prompt": "減法混色の色材のマゼンタが、主に吸収する光はどれですか。",
+   "sentence": "減法混色の色材のマゼンタが、主に吸収する光はどれですか。",
+   "explanation": "マゼンタは緑の光を吸収し、赤と青の光を反射（透過）します。赤と青の光が混ざるとマゼンタに見えます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤の光",
+    "青の光",
+    "黄の光",
+    "緑の光"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "緑の光"
+  },
+  {
+   "id": "new-cca-psy-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の印象を調べる心理実験の手順を、順番どおりに並べてください。",
+   "sentence": "色の印象を調べる心理実験の手順を、順番どおりに並べてください。",
+   "explanation": "心理実験では、まず目的と仮説を立て、それを確かめるための刺激（色見本）と評価方法を決めます。実験でデータを集めたあと、統計的に分析して結論を出します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "目的と仮説を立てる",
+    "色見本と評価方法を決める",
+    "実験を行ってデータを集める",
+    "統計的に分析して結論を出す"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "目的と仮説を立てる → 色見本と評価方法を決める → 実験を行ってデータを集める → 統計的に分析して結論を出す",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-psy-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "SD法で得た評価データに因子分析を行う目的として、適切なものはどれですか。",
+   "sentence": "SD法で得た評価データに因子分析を行う目的として、適切なものはどれですか。",
+   "explanation": "多くの形容詞対の評価には、互いに似た傾向をもつものがあります。因子分析を使うと、それらを少数の共通する因子（評価性・活動性・力量性など）にまとめて理解できます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "多くの評価尺度を、少数の因子にまとめる",
+    "評価に使った色見本の色を、測色する",
+    "評価の結果から、新しい色名を決める",
+    "評価用に、新しい色見本を作り直す"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "多くの評価尺度を、少数の因子にまとめる"
+  },
+  {
+   "id": "new-cca-psy-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の好みの調査で注意すべき点として、適切なものはどれですか。",
+   "sentence": "色の好みの調査で注意すべき点として、適切なものはどれですか。",
+   "explanation": "色の好みは年齢や性別、文化、時代などによって違いがあります。回答者の属性を記録して考慮し、色の提示条件もそろえることが大切です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "一人の回答だけで、全体の傾向を決める",
+    "回答者の年齢や文化などの違いを考慮する",
+    "画面に出した色の見え方は、気にしない",
+    "好みは変わらないので、一度調べれば足りる"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "回答者の年齢や文化などの違いを考慮する"
+  },
+  {
+   "id": "new-cca-psy-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "評定尺度法の説明として、適切なものはどれですか。",
+   "sentence": "評定尺度法の説明として、適切なものはどれですか。",
+   "explanation": "評定尺度法は、刺激ごとに「非常に好き」から「非常に嫌い」のような段階を用いて評価させる方法です。2つずつ比べるのは一対比較法、順番に並べるのは順位法です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "2つずつ組にして、どちらがよいか比べる方法",
+    "すべての刺激を、好ましい順に並べる方法",
+    "刺激ごとに、決められた段階で評価させる方法",
+    "観察者自身に、刺激を調整させる方法"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "刺激ごとに、決められた段階で評価させる方法"
+  },
+  {
+   "id": "new-cca-psy-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の感情効果のうち、文化や個人による違いが比較的大きいとされるものはどれですか。",
+   "sentence": "色の感情効果のうち、文化や個人による違いが比較的大きいとされるものはどれですか。",
+   "explanation": "暖かさや重さ、派手さなどの感じ方は多くの人に比較的共通していますが、好き・嫌いのような評価性の印象は、文化や個人の経験によって違いが大きくなりやすいとされます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "medium"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "好き・嫌いのような評価性の印象",
+    "暖かい・冷たいの感じ方",
+    "明るい色ほど軽く感じる傾向",
+    "鮮やかな色ほど派手に感じる傾向"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "好き・嫌いのような評価性の印象"
+  },
+  {
+   "id": "new-cca-psy-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "SD法でよく使われる評定の段階として、一般的なものはどれですか。",
+   "sentence": "SD法でよく使われる評定の段階として、一般的なものはどれですか。",
+   "explanation": "SD法では、形容詞対の間を5段階や7段階などに分けて評定させることが一般的です。段階が少なすぎると差が表せず、多すぎると判断が難しくなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "2段階",
+    "5段階や7段階",
+    "100段階",
+    "1段階"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "5段階や7段階"
+  },
+  {
+   "id": "new-cca-psy-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の好みを一対比較法で調べたとき、結果から得られるものとして適切なものはどれですか。",
+   "sentence": "色の好みを一対比較法で調べたとき、結果から得られるものとして適切なものはどれですか。",
+   "explanation": "一対比較法では、2色ずつの比較結果を集計・分析することで、各色の好ましさの程度を一つの尺度上の値として求められます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "各色の測色値",
+    "各色の色名",
+    "各色の好ましさを示す尺度値",
+    "各色の面積の比率"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "各色の好ましさを示す尺度値"
+  },
+  {
+   "id": "new-cca-psy-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の官能評価で、評価者を複数にする主な理由はどれですか。",
+   "sentence": "色の官能評価で、評価者を複数にする主な理由はどれですか。",
+   "explanation": "色の評価には個人差があるため、一人だけの判断では偏りが出ます。複数の評価者の結果を集めて分析すると、個人差の影響を減らし、結果の信頼性を高められます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "評価にかかる時間を、短くするため",
+    "色見本の数を、少なくするため",
+    "評価の基準を、人ごとに変えるため",
+    "個人差の影響を減らして、信頼性を高めるため"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "個人差の影響を減らして、信頼性を高めるため"
+  },
+  {
+   "id": "new-cca-psy-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "色の見え方の実験で、観察条件をそろえる理由として適切なものはどれですか。",
+   "sentence": "色の見え方の実験で、観察条件をそろえる理由として適切なものはどれですか。",
+   "explanation": "照明や背景、観察距離などの条件が違うと、色の見え方そのものが変わってしまいます。条件をそろえることで、色の違いによる影響だけを比べられます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "条件による影響を除いて、結果を比べられるようにするため",
+    "実験に参加する人を、楽しませるため",
+    "色見本の色を、より鮮やかに見せるため",
+    "実験の時間を、なるべく短くするため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "条件による影響を除いて、結果を比べられるようにするため"
+  },
+  {
+   "id": "new-cca-psy-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.psychology.new",
+   "categoryId": "cca.psychology",
+   "prompt": "写真や食品パッケージの色づくりで、記憶色を考慮する理由として適切なものはどれですか。",
+   "sentence": "写真や食品パッケージの色づくりで、記憶色を考慮する理由として適切なものはどれですか。",
+   "explanation": "人は空や肌、果物などの色を、実際より鮮やかで特徴的な色として記憶しやすい傾向があります。そのため、記憶色に近づけたほうが好ましく見えることがあります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "人は物の色を、実際より鮮やかで特徴的に記憶しやすいため",
+    "人は物の色を、実際より灰みがかって記憶しやすいため",
+    "記憶色は、測色値と必ず一致するため",
+    "記憶色は、誰にとってもまったく同じ色になるため"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "人は物の色を、実際より鮮やかで特徴的に記憶しやすいため"
+  },
+  {
+   "id": "new-cca-des-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "デザインの色彩計画を進める流れを、順番どおりに並べてください。",
+   "sentence": "デザインの色彩計画を進める流れを、順番どおりに並べてください。",
+   "explanation": "色彩計画では、まず目的や使用条件を整理し、コンセプトとイメージを決めます。次に具体的な配色案を作り、評価と修正を繰り返して完成させます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "目的と条件を整理する",
+    "コンセプトとイメージを決める",
+    "配色案を作る",
+    "評価して修正する"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "目的と条件を整理する → コンセプトとイメージを決める → 配色案を作る → 評価して修正する",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-des-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "ムーンとスペンサーの美度の考え方で、美度を高くするための方向性として適切なものはどれですか。",
+   "sentence": "ムーンとスペンサーの美度の考え方で、美度を高くするための方向性として適切なものはどれですか。",
+   "explanation": "ムーンとスペンサーは、美度を秩序の要素Oを複雑さの要素Cで割ったもの（M＝O／C）としました。複雑さを増やさずに秩序を高めるほど、美度は高くなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色の数を増やして、複雑にする",
+    "複雑さを増やさずに、秩序を高める",
+    "補色どうしだけで組み合わせる",
+    "明度の差をまったくなくす"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "複雑さを増やさずに、秩序を高める"
+  },
+  {
+   "id": "new-cca-des-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "色によって見た目の強さが違うことから、面積の比率で釣り合いをとる考え方は、イッテンのどの対比に関係しますか。",
+   "sentence": "色によって見た目の強さが違うことから、面積の比率で釣り合いをとる考え方は、イッテンのどの対比に関係しますか。",
+   "explanation": "イッテンの7つの対比の一つである面積対比は、色の強さの違いを面積の比率で釣り合わせる考え方です。強い色は小さな面積で、弱い色は大きな面積で使うと釣り合いやすくなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "寒暖対比",
+    "補色対比",
+    "明暗対比",
+    "面積対比"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "面積対比"
+  },
+  {
+   "id": "new-cca-des-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "情報の重要度に合わせた色の使い方として、適切なものはどれですか。",
+   "sentence": "情報の重要度に合わせた色の使い方として、適切なものはどれですか。",
+   "explanation": "重要な情報ほど背景との明度差や彩度の差を大きくして目立たせると、見る人が情報の優先順位を理解しやすくなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "重要な情報ほど、背景との明度差を大きくする",
+    "すべての情報を、同じ強さの色にする",
+    "重要な情報ほど、淡い色にする",
+    "色の数をなるべく多くする"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "重要な情報ほど、背景との明度差を大きくする"
+  },
+  {
+   "id": "new-cca-des-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "ベース・アソート・アクセントの考え方で、アクセントカラーの面積の目安として適切なものはどれですか。",
+   "sentence": "ベース・アソート・アクセントの考え方で、アクセントカラーの面積の目安として適切なものはどれですか。",
+   "explanation": "一般に、ベースカラーは約70％、アソートカラーは約25％、アクセントカラーは約5％が目安とされます。アクセントは小さな面積で全体を引き締めます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "全体の約70％",
+    "全体の約50％",
+    "全体の約25％",
+    "全体の約5％"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "全体の約5％"
+  },
+  {
+   "id": "new-cca-des-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "グラデーションを使ったデザインの効果として、適切なものはどれですか。",
+   "sentence": "グラデーションを使ったデザインの効果として、適切なものはどれですか。",
+   "explanation": "色を段階的に変化させるグラデーションは、奥行きや動き、時間の流れなどを表現しやすく、画面に自然なリズムを生みます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色の数が減って単調になる",
+    "色どうしの対比が最も強くなる",
+    "奥行きや動き、流れを表現しやすい",
+    "文字が必ず読みやすくなる"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "奥行きや動き、流れを表現しやすい"
+  },
+  {
+   "id": "new-cca-des-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "多くの色相を使うデザインで、トーンをそろえる利点として適切なものはどれですか。",
+   "sentence": "多くの色相を使うデザインで、トーンをそろえる利点として適切なものはどれですか。",
+   "explanation": "トーンをそろえると、明るさや鮮やかさの調子が共通するため、色相が多くても全体にまとまりが生まれます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色相が多くても、全体に統一感が出る",
+    "使える色相が1つに限られる",
+    "明度差が大きくなり、強い印象になる",
+    "すべての色が派手に見える"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "色相が多くても、全体に統一感が出る"
+  },
+  {
+   "id": "new-cca-des-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "ブランドのメインカラーを決めたあと、サブカラーを選ぶときの考え方として適切なものはどれですか。",
+   "sentence": "ブランドのメインカラーを決めたあと、サブカラーを選ぶときの考え方として適切なものはどれですか。",
+   "explanation": "サブカラーは、メインカラーを引き立てながら、ブランドの全体的な印象と調和する色を選びます。メインカラーとの色相やトーンの関係を考えて決めます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "メインカラーとまったく同じ色を選ぶ",
+    "メインカラーを引き立て、全体の印象に合う色を選ぶ",
+    "目立つ色を無作為に選ぶ",
+    "メインカラーとは関係なく選ぶ"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "メインカラーを引き立て、全体の印象に合う色を選ぶ"
+  },
+  {
+   "id": "new-cca-des-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "配色案を提案するとき、実際の色見本を示す理由として適切なものはどれですか。",
+   "sentence": "配色案を提案するとき、実際の色見本を示す理由として適切なものはどれですか。",
+   "explanation": "言葉や画面の色だけでは、相手が受け取る色の印象がずれることがあります。実際の色見本を示すと、配色の印象を正確に共有できます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色名だけで伝えるため",
+    "色の数を増やすため",
+    "配色の印象を、実際の色で正確に共有するため",
+    "画面の色と同じにするため"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "配色の印象を、実際の色で正確に共有するため"
+  },
+  {
+   "id": "new-cca-des-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.design.new",
+   "categoryId": "cca.design",
+   "prompt": "デザインで、有彩色の間に無彩色をはさむ効果として適切なものはどれですか。",
+   "sentence": "デザインで、有彩色の間に無彩色をはさむ効果として適切なものはどれですか。",
+   "explanation": "無彩色は色相をもたないため、有彩色どうしの間にはさむと、強すぎる対比をやわらげたり、ぼやけた配色を引き締めたりして、全体をまとめる役割を果たします。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "有彩色どうしの対比を整え、配色をまとめる",
+    "有彩色をすべて暖色に変える",
+    "有彩色の色相を補色に変える",
+    "有彩色の彩度をすべて同じにする"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "有彩色どうしの対比を整え、配色をまとめる"
+  },
+  {
+   "id": "new-cca-biz-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "製品のライフサイクルの段階を、順番どおりに並べてください。",
+   "sentence": "製品のライフサイクルの段階を、順番どおりに並べてください。",
+   "explanation": "製品は一般に、市場に出たばかりの導入期、売上が伸びる成長期、売上が安定する成熟期、売上が減っていく衰退期の順にたどります。段階によって色の戦略も変わります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "導入期",
+    "成長期",
+    "成熟期",
+    "衰退期"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "導入期 → 成長期 → 成熟期 → 衰退期",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-biz-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "CMFの「F」が表すものとして、適切なものはどれですか。",
+   "sentence": "CMFの「F」が表すものとして、適切なものはどれですか。",
+   "explanation": "CMFはColor（色）、Material（素材）、Finish（仕上げ・表面加工）の頭文字です。同じ色でも、つやの有無などの仕上げによって印象が大きく変わります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "形（Form）",
+    "機能（Function）",
+    "仕上げ（Finish）",
+    "流行（Fashion）"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "仕上げ（Finish）"
+  },
+  {
+   "id": "new-cca-biz-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "色彩のみからなる商標の登録で、一般に重要になることとして適切なものはどれですか。",
+   "sentence": "色彩のみからなる商標の登録で、一般に重要になることとして適切なものはどれですか。",
+   "explanation": "色そのものは本来、誰もが使えるものです。色彩のみの商標では、その色を長く使い続けた結果、特定の企業の商品だと広く認識されていることが重要になります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色がほかの色より、特に鮮やかである",
+    "その色で特定の企業の商品だと広く認識されている",
+    "商品に使う色の数が、とても多い",
+    "色の名前が、珍しく覚えやすい"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "その色で特定の企業の商品だと広く認識されている"
+  },
+  {
+   "id": "new-cca-biz-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "成熟期の商品に新しいカラーを追加する主な目的として、適切なものはどれですか。",
+   "sentence": "成熟期の商品に新しいカラーを追加する主な目的として、適切なものはどれですか。",
+   "explanation": "成熟期は売上が安定する一方、新鮮さが失われがちです。新しいカラーを追加すると話題性が生まれ、買い替えや新しい購買層の需要を引き出すきっかけになります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "生産を止める準備をするため",
+    "色の数を減らすため",
+    "広告を出さずに済ませるため",
+    "新鮮さを出し、買い替えや新しい需要を促すため"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "新鮮さを出し、買い替えや新しい需要を促すため"
+  },
+  {
+   "id": "new-cca-biz-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "ブランドの色を正しく使い続けるために作られるものとして、適切なものはどれですか。",
+   "sentence": "ブランドの色を正しく使い続けるために作られるものとして、適切なものはどれですか。",
+   "explanation": "ブランドガイドラインには、ブランドカラーの色の値や使い方、組み合わせの決まりなどがまとめられ、誰が制作しても色の印象がぶれないようにします。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色の使い方を定めたブランドガイドライン",
+    "次のシーズンの流行色の予測",
+    "販売の計画表",
+    "工場の製造工程表"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "色の使い方を定めたブランドガイドライン"
+  },
+  {
+   "id": "new-cca-biz-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "商品を海外に展開するとき、色について注意すべきこととして適切なものはどれですか。",
+   "sentence": "商品を海外に展開するとき、色について注意すべきこととして適切なものはどれですか。",
+   "explanation": "色の象徴的な意味や好みは、国や地域、文化によって異なることがあります。展開する地域の文化を調べ、誤解を招かない色を選ぶことが大切です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "どの国でも色の意味は同じなので、気にしない",
+    "その年の流行色を、そのまま採用する",
+    "国や地域によって色の意味や好みが違うことに配慮する",
+    "色をすべて無彩色に変える"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "国や地域によって色の意味や好みが違うことに配慮する"
+  },
+  {
+   "id": "new-cca-biz-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "売り場で、同じ色の商品をまとめて陳列する方法の効果として適切なものはどれですか。",
+   "sentence": "売り場で、同じ色の商品をまとめて陳列する方法の効果として適切なものはどれですか。",
+   "explanation": "同じ色の商品をまとめると色の面積が大きくなり、遠くからでも目を引きます。色ごとに選びやすくなるという利点もあります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "色の面積が大きくなり、遠くからも目を引く",
+    "商品が見つけにくくなる",
+    "色が混ざって見える",
+    "照明が不要になる"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "色の面積が大きくなり、遠くからも目を引く"
+  },
+  {
+   "id": "new-cca-biz-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "色の好みの調査結果を商品に生かすときに、注意すべきこととして適切なものはどれですか。",
+   "sentence": "色の好みの調査結果を商品に生かすときに、注意すべきこととして適切なものはどれですか。",
+   "explanation": "一般に好まれる色でも、商品の種類や使う場面によっては選ばれないことがあります。好みの調査に加え、商品の用途や販売データなども合わせて判断します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "好まれる色は、どの商品でも売れる",
+    "調査は一度行えば十分である",
+    "調査結果は商品企画に関係しない",
+    "好まれる色と、実際に売れる色は一致しないこともある"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "好まれる色と、実際に売れる色は一致しないこともある"
+  },
+  {
+   "id": "new-cca-biz-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "流行色の予測情報を早い段階で得ることの利点として、適切なものはどれですか。",
+   "sentence": "流行色の予測情報を早い段階で得ることの利点として、適切なものはどれですか。",
+   "explanation": "素材の開発から製品の販売までには長い時間がかかります。流行色の情報を早く得れば、糸や生地、製品の企画に余裕をもって取り入れられます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "製品に使う色の数を、大幅に減らせる",
+    "素材や製品の企画に、時間をかけて取り入れられる",
+    "売り場の照明の条件を、自由に変えられる",
+    "商品の色名を、自動的に決められる"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "素材や製品の企画に、時間をかけて取り入れられる"
+  },
+  {
+   "id": "new-cca-biz-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.business.new",
+   "categoryId": "cca.business",
+   "prompt": "商品のジャンルで定番になっている色をパッケージに使う利点として、適切なものはどれですか。",
+   "sentence": "商品のジャンルで定番になっている色をパッケージに使う利点として、適切なものはどれですか。",
+   "explanation": "緑茶の緑のように、商品のジャンルで定番になっている色を使うと、どんな商品かが一目で伝わります。一方で、同じ色の商品の中で埋もれない工夫も必要です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "棚の中で目立たなくなる",
+    "どんな商品かが一目で伝わりやすい",
+    "商品の味が変わる",
+    "パッケージの印刷が不要になる"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "どんな商品かが一目で伝わりやすい"
+  },
+  {
+   "id": "new-cca-env-01",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "公共サインを計画する流れを、順番どおりに並べてください。",
+   "sentence": "公共サインを計画する流れを、順番どおりに並べてください。",
+   "explanation": "公共サインは、まず誰がどのように移動するかを調べ、必要な情報と表示方法を整理します。そのうえで色や書体、図記号を決め、設置後に見え方を確認して改善します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "order",
+   "choices": [
+    "利用者と人の流れを調べる",
+    "伝える情報と表示方法を整理する",
+    "色や書体、図記号を決める",
+    "設置して見え方を確認する"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "利用者と人の流れを調べる → 伝える情報と表示方法を整理する → 色や書体、図記号を決める → 設置して見え方を確認する",
+   "presentation": {
+    "kind": "order",
+    "orderLabels": [
+     "はじめ",
+     "おわり"
+    ]
+   }
+  },
+  {
+   "id": "new-cca-env-02",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "安全色のうち、放射能に関する表示に使われる色はどれですか。",
+   "sentence": "安全色のうち、放射能に関する表示に使われる色はどれですか。",
+   "explanation": "JISの安全色では、赤紫が放射能を表す色として使われます。赤は禁止・停止・防火、黄は注意、緑は安全状態、青は指示を表します。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "medium"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "青",
+    "緑",
+    "赤紫",
+    "黄赤"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "赤紫"
+  },
+  {
+   "id": "new-cca-env-03",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "安全色を目立たせるために組み合わせる「対比色」として使われるものはどれですか。",
+   "sentence": "安全色を目立たせるために組み合わせる「対比色」として使われるものはどれですか。",
+   "explanation": "安全色の表示では、安全色をより目立たせるための対比色として白と黒が使われます。たとえば黄には黒、赤には白を組み合わせます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤と緑",
+    "白と黒",
+    "青と黄",
+    "灰と茶"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "白と黒"
+  },
+  {
+   "id": "new-cca-env-04",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "景観計画で、建物の色彩を基準に合わせる意味として適切なものはどれですか。",
+   "sentence": "景観計画で、建物の色彩を基準に合わせる意味として適切なものはどれですか。",
+   "explanation": "個々の建物が自由に色を選ぶと、街並みにまとまりがなくなることがあります。色彩基準を設けることで、地域全体として調和のとれた景観をつくれます。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "建物ごとに、個性の強さを競わせるため",
+    "その年の流行色を、街に広めるため",
+    "使える塗料の種類を、減らすため",
+    "地域全体として、まとまりのある景観をつくるため"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "地域全体として、まとまりのある景観をつくるため"
+  },
+  {
+   "id": "new-cca-env-05",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "ユニバーサルデザインの考え方として、適切なものはどれですか。",
+   "sentence": "ユニバーサルデザインの考え方として、適切なものはどれですか。",
+   "explanation": "ユニバーサルデザインは、年齢や能力、状況にかかわらず、できるだけ多くの人が使いやすいように、最初から考えて設計する考え方です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "年齢や能力にかかわらず、多くの人が使いやすくする",
+    "障害のある人のためにだけ、特別に設計する",
+    "利用の多い若い人に合わせて、設計する",
+    "使いやすさより、見た目の新しさを優先する"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "年齢や能力にかかわらず、多くの人が使いやすくする"
+  },
+  {
+   "id": "new-cca-env-06",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "景観に配慮した夜間の屋外照明の考え方として、適切なものはどれですか。",
+   "sentence": "景観に配慮した夜間の屋外照明の考え方として、適切なものはどれですか。",
+   "explanation": "過剰な光は、まぶしさや夜空の明るさ、周辺への影響につながります。必要な場所を適切な明るさと光の色で照らすことが、景観にも人にもやさしい照明です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "必要な場所を適切に照らし、過剰な光を避ける",
+    "なるべく強い光で、街全体を照らす",
+    "色の強い照明を、たくさん使う",
+    "照明はまったく使わないようにする"
+   ],
+   "correctIndex": 0,
+   "proposedAnswer": "必要な場所を適切に照らし、過剰な光を避ける"
+  },
+  {
+   "id": "new-cca-env-07",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "公共空間の色彩で、地域らしさを表す方法として適切なものはどれですか。",
+   "sentence": "公共空間の色彩で、地域らしさを表す方法として適切なものはどれですか。",
+   "explanation": "地域の土や石、植物、伝統工芸などに由来する色を取り入れると、その土地らしさを感じさせる公共空間になります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "全国の公共空間で同じ色を使う",
+    "その年の流行色を取り入れる",
+    "目立つ蛍光色を使う",
+    "地域の自然や伝統に由来する色を取り入れる"
+   ],
+   "correctIndex": 3,
+   "proposedAnswer": "地域の自然や伝統に由来する色を取り入れる"
+  },
+  {
+   "id": "new-cca-env-08",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "病院の待合室で、落ち着きと安心感を与える配色として適切なものはどれですか。",
+   "sentence": "病院の待合室で、落ち着きと安心感を与える配色として適切なものはどれですか。",
+   "explanation": "彩度を抑えた穏やかな暖色系や中性色は、緊張をやわらげ、落ち着きと安心感を与えやすい配色です。鮮やかな色や強い対比は刺激が強くなります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "鮮やかな赤を中心にした配色",
+    "彩度を抑えた穏やかな暖色系や中性色",
+    "黒を中心にした重厚な配色",
+    "蛍光色を多く使った配色"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "彩度を抑えた穏やかな暖色系や中性色"
+  },
+  {
+   "id": "new-cca-env-09",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "色覚の多様性に配慮したハザードマップの色分けの工夫として、適切なものはどれですか。",
+   "sentence": "色覚の多様性に配慮したハザードマップの色分けの工夫として、適切なものはどれですか。",
+   "explanation": "危険度などを色だけで示すと、色を見分けにくい人には伝わりません。明度差や模様、文字を組み合わせると、誰にとっても分かりやすいハザードマップになります。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "赤と緑の違いだけで区別する",
+    "色を減らして1色だけにする",
+    "色の違いに加えて、明度差や模様、文字で区別する",
+    "凡例を省いて見た目をすっきりさせる"
+   ],
+   "correctIndex": 2,
+   "proposedAnswer": "色の違いに加えて、明度差や模様、文字で区別する"
+  },
+  {
+   "id": "new-cca-env-10",
+   "version": 1,
+   "grade": "cc-advance",
+   "examStage": "cc",
+   "skillId": "cca.environment.new",
+   "categoryId": "cca.environment",
+   "prompt": "視力の弱い人にも配慮した誘導サインで、色を決めるときに特に重視することはどれですか。",
+   "sentence": "視力の弱い人にも配慮した誘導サインで、色を決めるときに特に重視することはどれですか。",
+   "explanation": "視力が弱い人や高齢者にとっては、色相の違いより明度差のほうが見分けやすさに大きく影響します。サインと背景の明度差を十分にとることが大切です。",
+   "difficulty": "standard",
+   "validationStatus": "authored-checked",
+   "sourceGroup": "authoring/claude-2026-11",
+   "qa": {
+    "method": "tools/check_question_output.py の品質チェックを通過",
+    "confidence": "high"
+   },
+   "questionType": "text_choice",
+   "choices": [
+    "サインと背景の色相を近づける",
+    "サインと背景の明度差を十分にとる",
+    "サインを淡い色どうしでまとめる",
+    "サインの色を毎年変える"
+   ],
+   "correctIndex": 1,
+   "proposedAnswer": "サインと背景の明度差を十分にとる"
+  }
+ ]
+}
